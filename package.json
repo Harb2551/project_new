@@ -1,0 +1,11 @@
+{
+  "name": "cruzo-car-rental",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install-all": "cd backend && mvn install && cd ../frontend && npm install",
+    "prestart": "bash setup.sh",
+    "start": "bash setup.sh start",
+    "test": "cd backend && mvn test -Dtest=com.cruzo.CarHostingTest; cd .. && mkdir -p ./output && mv ./backend/target/surefire-reports/TEST-com.cruzo.CarHostingTest.xml ./output/result.xml"
+  }
+}

@@ -1,0 +1,36 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot: Backend",
+            "request": "launch",
+            "mainClass": "com.cruzo.CruzoApplication",
+            "cwd": "${workspaceFolder}/backend",
+            "console": "integratedTerminal",
+            "presentation": {
+                "hidden": true
+            }
+        },
+        {
+            "type": "node-terminal",
+            "name": "React: Frontend",
+            "request": "launch",
+            "command": "cd frontend && npm start",
+            "cwd": "${workspaceFolder}",
+            "presentation": {
+                "hidden": true
+            }
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Debug Cruzo Application",
+            "configurations": ["Spring Boot: Backend", "React: Frontend"],
+            "stopAll": true,
+            "presentation": {
+                "order": 1
+            }
+        }
+    ]
+}
